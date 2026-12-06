@@ -1,7 +1,7 @@
 'use client';
 
 import { useSite } from './SiteProvider';
-import { PHONE_1, PHONE_2 } from '@/lib/content';
+import { PHONE_1 } from '@/lib/content';
 
 export default function Footer() {
   const { t } = useSite();
@@ -21,7 +21,7 @@ export default function Footer() {
                 <p>{f.addressLines[1]}</p>
                 <p>{f.addressLines[2]}</p>
                 <p className="mt-3">
-                  <strong>{f.phone}</strong> <a href="tel:+918865832516">{PHONE_1}</a>, <a href="tel:+918923246999">{PHONE_2}</a>
+                  <strong>{f.phone}</strong> <a href="tel:+918865832516">{PHONE_1}</a>
                 </p>
               </div>
             </div>

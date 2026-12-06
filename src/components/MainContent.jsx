@@ -1,7 +1,7 @@
 'use client';
 
 import { useSite } from './SiteProvider';
-import { PHONE_1, PHONE_2, PLUS_CODE, MAPS_PLACE_URL, MAPS_DIRECTIONS_URL } from '@/lib/content';
+import { PHONE_1, PLUS_CODE, MAPS_PLACE_URL, MAPS_DIRECTIONS_URL } from '@/lib/content';
 
 export default function MainContent() {
   const { t } = useSite();
@@ -56,7 +56,7 @@ export default function MainContent() {
             <div className="col-lg-6" data-aos="fade-up" data-aos-delay="200">
               <p><i className="bi bi-geo-alt-fill"></i> {t.about.address}</p>
               <p>
-                <i className="bi bi-telephone-fill"></i> <a href="tel:+918865832516">{PHONE_1}</a> | <a href="tel:+918923246999">{PHONE_2}</a>
+                <i className="bi bi-telephone-fill"></i> <a href="tel:+918865832516">{PHONE_1}</a>
               </p>
               <p>{t.about.closing}</p>
             </div>
@@ -193,7 +193,6 @@ export default function MainContent() {
                   <div>
                     <h3>{t.contact.call}</h3>
                     <p><a href="tel:+918865832516">{PHONE_1}</a></p>
-                    <p><a href="tel:+918923246999">{PHONE_2}</a></p>
                   </div>
                 </div>
                 <div className="info-item d-flex" data-aos="fade-up" data-aos-delay="350">

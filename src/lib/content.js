@@ -1,6 +1,5 @@
 // All visible text of the website, in simple Indian English and in Hindi.
 export const PHONE_1 = '+91-8865832516';
-export const PHONE_2 = '+91-8923246999';
 export const PLUS_CODE = 'XG3W+VQ';
 export const MAPS_PLACE_URL = 'https://www.google.com/maps/place/The+Royal+Orbit/@29.9546494,77.5469736,17z/data=!4m6!3m5!1s0x390eeb8e24c40287:0x55e62d65f5cbe873!8m2!3d29.9546494!4d77.5469736';
 export const MAPS_DIRECTIONS_URL = 'https://www.google.com/maps/dir/?api=1&destination=29.9546494,77.5469736';
@@ -71,8 +70,8 @@ export const dict = {
       sub: 'Quick answers about staying with us',
       items: [
         ['What is the room price per night?', 'A room at The Royal Orbit costs ₹1200 per night.'],
-        ['How can I book a room?', `Call us on ${PHONE_1} or ${PHONE_2}, send us a message on WhatsApp, or visit us at Chabara Complex, Near Parsvnath Plaza, Court Road, Saharanpur.`],
-        ['What are the check-in and check-out times?', 'Check-in: 12 AM. Check-out: 11 AM.'],
+        ['How can I book a room?', `Call us on ${PHONE_1}, send us a message on WhatsApp, or visit us at Chabara Complex, Near Parsvnath Plaza, Court Road, Saharanpur.`],
+        ['What are the check-in and check-out times?', 'Check-in: 12 PM. Check-out: 11 AM.'],
         ['Is Wi-Fi free?', 'Yes. We give free high-speed Wi-Fi to all our guests.'],
         ['Is breakfast included in the room price?', 'No, breakfast is not included. You can have meals at our in-house restaurant.'],
         ['Is parking available?', 'Yes, we give free parking to our guests.'],
@@ -176,8 +175,8 @@ export const dict = {
       sub: 'हमारे यहाँ ठहरने के बारे में आसान जवाब',
       items: [
         ['एक रात के कमरे का किराया कितना है?', 'द रॉयल ऑर्बिट में एक कमरे का किराया ₹1200 प्रति रात है।'],
-        ['कमरा कैसे बुक करें?', `हमें ${PHONE_1} या ${PHONE_2} पर कॉल करें, WhatsApp पर मैसेज करें, या चबरा कॉम्प्लेक्स, पार्श्वनाथ प्लाज़ा के पास, कोर्ट रोड, सहारनपुर आ जाएँ।`],
-        ['चेक-इन और चेक-आउट का समय क्या है?', 'चेक-इन: रात 12 बजे। चेक-आउट: सुबह 11 बजे।'],
+        ['कमरा कैसे बुक करें?', `हमें ${PHONE_1} पर कॉल करें, WhatsApp पर मैसेज करें, या चबरा कॉम्प्लेक्स, पार्श्वनाथ प्लाज़ा के पास, कोर्ट रोड, सहारनपुर आ जाएँ।`],
+        ['चेक-इन और चेक-आउट का समय क्या है?', 'चेक-इन: दोपहर 12 बजे। चेक-आउट: सुबह 11 बजे।'],
         ['क्या वाई-फाई फ्री है?', 'जी हाँ। हम सभी मेहमानों को फ्री हाई-स्पीड वाई-फाई देते हैं।'],
         ['क्या किराये में नाश्ता शामिल है?', 'नहीं, नाश्ता किराये में शामिल नहीं है। आप हमारे होटल रेस्टोरेंट में खाना खा सकते हैं।'],
         ['क्या पार्किंग मिलेगी?', 'जी हाँ, हम मेहमानों को फ्री पार्किंग देते हैं।'],
