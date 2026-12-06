@@ -31,7 +31,7 @@ export default function MainContent() {
               </div>
             </div>
             <div className="col-lg-6 order-1 order-lg-2 hero-img" data-aos="zoom-out" data-aos-delay="200">
-              <img src="/assets/img/image-2.jpg" alt={t.hero.imgAlt} className="img-fluid animated" width="600" height="400" />
+              <img src="/assets/img/room-new-4.jpg" alt={t.hero.imgAlt} className="img-fluid animated" width="600" height="400" />
             </div>
           </div>
         </div>
@@ -117,10 +117,10 @@ export default function MainContent() {
         </div>
         <div className="container">
           <div className="row gy-4" data-aos="fade-up" data-aos-delay="100">
-            {t.gallery.items.map(({ n, name }) => (
-              <div key={n} className="col-lg-4 col-md-6 portfolio-item">
-                <a href={`/assets/img/image-${n}.jpg`} className="glightbox" data-gallery="hotel-gallery" data-title={name} title={name}>
-                  <img src={`/assets/img/image-${n}.jpg`} alt={name} className="img-fluid gallery-img" loading="lazy" width="500" height="375" />
+            {t.gallery.items.map(({ src, name }) => (
+              <div key={src} className="col-lg-4 col-md-6 portfolio-item">
+                <a href={`/assets/img/${src}`} className="glightbox" data-gallery="hotel-gallery" data-title={name} title={name}>
+                  <img src={`/assets/img/${src}`} alt={name} className="img-fluid gallery-img" loading="lazy" width="500" height="375" />
                 </a>
                 <p className="gallery-caption">{name}</p>
               </div>
