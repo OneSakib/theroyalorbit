@@ -19,6 +19,7 @@ export default function Footer() {
               <div className="footer-contact pt-3">
                 <p>{f.addressLines[0]}</p>
                 <p>{f.addressLines[1]}</p>
+                <p>{f.addressLines[2]}</p>
                 <p className="mt-3">
                   <strong>{f.phone}</strong> <a href="tel:+918865832516">{PHONE_1}</a>, <a href="tel:+918923246999">{PHONE_2}</a>
                 </p>

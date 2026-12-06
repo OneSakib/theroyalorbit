@@ -1,7 +1,7 @@
 'use client';
 
 import { useSite } from './SiteProvider';
-import { PHONE_1, PHONE_2 } from '@/lib/content';
+import { PHONE_1, PHONE_2, PLUS_CODE, MAPS_PLACE_URL, MAPS_DIRECTIONS_URL } from '@/lib/content';
 
 export default function MainContent() {
   const { t } = useSite();
@@ -20,7 +20,8 @@ export default function MainContent() {
                 <span className="stars">
                   {[0, 1, 2, 3, 4].map((i) => <i key={i} className="bi bi-star-fill"></i>)}
                 </span>{' '}
-                <strong>5.0</strong> <span>{t.hero.rating}</span>
+                <strong>5.0</strong>{' '}
+                <a href={MAPS_PLACE_URL} target="_blank" rel="noopener noreferrer" title={t.hero.ratingLink} className="rating-link">{t.hero.rating}</a>
               </div>
               <div className="d-flex flex-wrap gap-3 align-items-center">
                 <a href="tel:+918865832516" className="btn-get-started">{t.hero.call}</a>
@@ -184,6 +185,7 @@ export default function MainContent() {
                     <h3>{t.contact.address}</h3>
                     <p>{t.contact.addressLines[0]}</p>
                     <p>{t.contact.addressLines[1]}</p>
+                    <p>{t.contact.addressLines[2]}</p>
                   </div>
                 </div>
                 <div className="info-item d-flex" data-aos="fade-up" data-aos-delay="300">
@@ -192,6 +194,14 @@ export default function MainContent() {
                     <h3>{t.contact.call}</h3>
                     <p><a href="tel:+918865832516">{PHONE_1}</a></p>
                     <p><a href="tel:+918923246999">{PHONE_2}</a></p>
+                  </div>
+                </div>
+                <div className="info-item d-flex" data-aos="fade-up" data-aos-delay="350">
+                  <i className="bi bi-map flex-shrink-0"></i>
+                  <div>
+                    <h3>{t.contact.maps}</h3>
+                    <p><a href={MAPS_DIRECTIONS_URL} target="_blank" rel="noopener noreferrer">{t.contact.directions}</a></p>
+                    <p>{t.contact.plus}: {PLUS_CODE}</p>
                   </div>
                 </div>
                 <div className="info-item d-flex" data-aos="fade-up" data-aos-delay="400">

@@ -72,3 +72,4 @@ html[lang=hi] h1,html[lang=hi] h2,html[lang=hi] h3{line-height:1.35}
 }
 @media (max-width:1200px){.header .header-controls{order:2}}
 .gallery-caption{margin:8px 0 0;font-size:15px;font-weight:600;color:var(--heading-color);text-align:center}
+.rating-link{color:inherit;text-decoration:underline;text-underline-offset:3px}

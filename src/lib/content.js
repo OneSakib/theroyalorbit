@@ -1,6 +1,9 @@
 // All visible text of the website, in simple Indian English and in Hindi.
 export const PHONE_1 = '+91-8865832516';
 export const PHONE_2 = '+91-8923246999';
+export const PLUS_CODE = 'XG3W+VQ';
+export const MAPS_PLACE_URL = 'https://www.google.com/maps/place/The+Royal+Orbit/@29.9546494,77.5469736,17z/data=!4m6!3m5!1s0x390eeb8e24c40287:0x55e62d65f5cbe873!8m2!3d29.9546494!4d77.5469736';
+export const MAPS_DIRECTIONS_URL = 'https://www.google.com/maps/dir/?api=1&destination=29.9546494,77.5469736';
 
 export const dict = {
   en: {
@@ -11,6 +14,7 @@ export const dict = {
       title: 'A Comfortable Stay in the Heart of Saharanpur',
       sub: 'Clean rooms, free Wi-Fi and free parking. Only ₹1200 per night.',
       rating: 'on Google · 16 reviews',
+      ratingLink: 'See reviews on Google Maps',
       call: 'Call to Book',
       whatsapp: 'WhatsApp Us',
       imgAlt: 'A room at The Royal Orbit',
@@ -19,8 +23,8 @@ export const dict = {
       title: 'About Us',
       sub: 'Welcome to The Royal Orbit – comfort at a fair price',
       p1: 'The Royal Orbit is in the heart of Saharanpur. We offer clean, comfortable rooms at a fair price. Whether you are here for work or for a family visit, our friendly staff will make your stay easy and pleasant.',
-      points: ['Clean and comfortable rooms', 'Fair price – only ₹1200 per night', 'Free Wi-Fi and free parking', 'Help available 24 hours a day'],
-      address: 'Chabara Complex, Near Parsvnath Plaza, Court Road, Mission Compound, Saharanpur, Uttar Pradesh 247001.',
+      points: ['Clean and comfortable rooms', 'Fair price – only ₹1200 per night', 'Free Wi-Fi and free parking', 'Help available 24 hours a day', 'LGBTQ+ friendly – everyone is welcome'],
+      address: 'Chabara Complex, Near Parsvnath Plaza, Court Road (near Reliance Digital), Mission Compound, Saharanpur, Uttar Pradesh 247001.',
       closing: 'We would be happy to welcome you.',
     },
     amenities: {
@@ -68,7 +72,7 @@ export const dict = {
       items: [
         ['What is the room price per night?', 'A room at The Royal Orbit costs ₹1200 per night.'],
         ['How can I book a room?', `Call us on ${PHONE_1} or ${PHONE_2}, send us a message on WhatsApp, or visit us at Chabara Complex, Near Parsvnath Plaza, Court Road, Saharanpur.`],
-        ['What are the check-in and check-out times?', 'Check-in: 12 AM. Check-out: 12 PM.'],
+        ['What are the check-in and check-out times?', 'Check-in: 12 AM. Check-out: 11 AM.'],
         ['Is Wi-Fi free?', 'Yes. We give free high-speed Wi-Fi to all our guests.'],
         ['Is breakfast included in the room price?', 'No, breakfast is not included. You can have meals at our in-house restaurant.'],
         ['Is parking available?', 'Yes, we give free parking to our guests.'],
@@ -82,14 +86,17 @@ export const dict = {
       title: 'Contact',
       sub: 'Call or WhatsApp us to book your room',
       address: 'Address',
-      addressLines: ['Chabara Complex, Near Parsvnath Plaza, Court Road, Mission Compound', 'Saharanpur, Uttar Pradesh 247001'],
+      addressLines: ['Chabara Complex, Near Parsvnath Plaza, Court Road', 'Near Reliance Digital, Mission Compound', 'Saharanpur, Uttar Pradesh 247001'],
       call: 'Call Us',
       whatsapp: 'WhatsApp',
       chat: 'Chat with us',
       mapTitle: 'The Royal Orbit on Google Maps',
+      maps: 'Google Maps',
+      directions: 'Get directions',
+      plus: 'Plus Code',
     },
     footer: {
-      addressLines: ['Chabara Complex, Near Parsvnath Plaza, Court Road,', 'Mission Compound, Saharanpur, Uttar Pradesh 247001'],
+      addressLines: ['Chabara Complex, Near Parsvnath Plaza, Court Road,', 'Near Reliance Digital, Mission Compound,', 'Saharanpur, Uttar Pradesh 247001'],
       phone: 'Phone:',
       quick: 'Quick Links',
       book: 'Book Your Stay',
@@ -112,6 +119,7 @@ export const dict = {
       title: 'सहारनपुर के बीचों-बीच एक आरामदायक ठिकाना',
       sub: 'साफ़-सुथरे कमरे, फ्री वाई-फाई और फ्री पार्किंग। सिर्फ़ ₹1200 प्रति रात।',
       rating: 'Google पर · 16 रिव्यू',
+      ratingLink: 'Google Maps पर रिव्यू देखें',
       call: 'कॉल करके बुक करें',
       whatsapp: 'WhatsApp करें',
       imgAlt: 'द रॉयल ऑर्बिट का एक कमरा',
@@ -120,8 +128,8 @@ export const dict = {
       title: 'हमारे बारे में',
       sub: 'द रॉयल ऑर्बिट में आपका स्वागत है – सही दाम में आराम',
       p1: 'द रॉयल ऑर्बिट सहारनपुर के बीचों-बीच है। हम सही दाम पर साफ़ और आरामदायक कमरे देते हैं। आप काम से आए हों या परिवार से मिलने, हमारा मिलनसार स्टाफ़ आपका ठहरना आसान और अच्छा बनाएगा।',
-      points: ['साफ़ और आरामदायक कमरे', 'सही दाम – सिर्फ़ ₹1200 प्रति रात', 'फ्री वाई-फाई और फ्री पार्किंग', 'दिन-रात 24 घंटे मदद'],
-      address: 'चबरा कॉम्प्लेक्स, पार्श्वनाथ प्लाज़ा के पास, कोर्ट रोड, मिशन कंपाउंड, सहारनपुर, उत्तर प्रदेश 247001।',
+      points: ['साफ़ और आरामदायक कमरे', 'सही दाम – सिर्फ़ ₹1200 प्रति रात', 'फ्री वाई-फाई और फ्री पार्किंग', 'दिन-रात 24 घंटे मदद', 'LGBTQ+ फ्रेंडली – सभी का स्वागत है'],
+      address: 'चबरा कॉम्प्लेक्स, पार्श्वनाथ प्लाज़ा के पास, कोर्ट रोड (रिलायंस डिजिटल के पास), मिशन कंपाउंड, सहारनपुर, उत्तर प्रदेश 247001।',
       closing: 'हमें आपका स्वागत करके खुशी होगी।',
     },
     amenities: {
@@ -169,7 +177,7 @@ export const dict = {
       items: [
         ['एक रात के कमरे का किराया कितना है?', 'द रॉयल ऑर्बिट में एक कमरे का किराया ₹1200 प्रति रात है।'],
         ['कमरा कैसे बुक करें?', `हमें ${PHONE_1} या ${PHONE_2} पर कॉल करें, WhatsApp पर मैसेज करें, या चबरा कॉम्प्लेक्स, पार्श्वनाथ प्लाज़ा के पास, कोर्ट रोड, सहारनपुर आ जाएँ।`],
-        ['चेक-इन और चेक-आउट का समय क्या है?', 'चेक-इन: रात 12 बजे। चेक-आउट: दोपहर 12 बजे।'],
+        ['चेक-इन और चेक-आउट का समय क्या है?', 'चेक-इन: रात 12 बजे। चेक-आउट: सुबह 11 बजे।'],
         ['क्या वाई-फाई फ्री है?', 'जी हाँ। हम सभी मेहमानों को फ्री हाई-स्पीड वाई-फाई देते हैं।'],
         ['क्या किराये में नाश्ता शामिल है?', 'नहीं, नाश्ता किराये में शामिल नहीं है। आप हमारे होटल रेस्टोरेंट में खाना खा सकते हैं।'],
         ['क्या पार्किंग मिलेगी?', 'जी हाँ, हम मेहमानों को फ्री पार्किंग देते हैं।'],
@@ -183,14 +191,17 @@ export const dict = {
       title: 'संपर्क',
       sub: 'कमरा बुक करने के लिए कॉल या WhatsApp करें',
       address: 'पता',
-      addressLines: ['चबरा कॉम्प्लेक्स, पार्श्वनाथ प्लाज़ा के पास, कोर्ट रोड, मिशन कंपाउंड', 'सहारनपुर, उत्तर प्रदेश 247001'],
+      addressLines: ['चबरा कॉम्प्लेक्स, पार्श्वनाथ प्लाज़ा के पास, कोर्ट रोड', 'रिलायंस डिजिटल के पास, मिशन कंपाउंड', 'सहारनपुर, उत्तर प्रदेश 247001'],
       call: 'कॉल करें',
       whatsapp: 'WhatsApp',
       chat: 'हमसे चैट करें',
       mapTitle: 'Google Maps पर द रॉयल ऑर्बिट',
+      maps: 'Google Maps',
+      directions: 'रास्ता देखें',
+      plus: 'प्लस कोड',
     },
     footer: {
-      addressLines: ['चबरा कॉम्प्लेक्स, पार्श्वनाथ प्लाज़ा के पास, कोर्ट रोड,', 'मिशन कंपाउंड, सहारनपुर, उत्तर प्रदेश 247001'],
+      addressLines: ['चबरा कॉम्प्लेक्स, पार्श्वनाथ प्लाज़ा के पास, कोर्ट रोड,', 'रिलायंस डिजिटल के पास, मिशन कंपाउंड,', 'सहारनपुर, उत्तर प्रदेश 247001'],
       phone: 'फ़ोन:',
       quick: 'ज़रूरी लिंक',
       book: 'अपना कमरा बुक करें',
