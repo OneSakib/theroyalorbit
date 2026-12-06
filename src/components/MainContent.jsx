@@ -3,8 +3,6 @@
 import { useSite } from './SiteProvider';
 import { PHONE_1, PHONE_2 } from '@/lib/content';
 
-const gallery = [2, 3, 4, 5, 6, 7, 8, 9];
-
 export default function MainContent() {
   const { t } = useSite();
   const wa = `https://wa.me/918865832516?text=${encodeURIComponent(t.whatsappText)}`;
@@ -118,11 +116,12 @@ export default function MainContent() {
         </div>
         <div className="container">
           <div className="row gy-4" data-aos="fade-up" data-aos-delay="100">
-            {gallery.map((n, i) => (
+            {t.gallery.items.map(({ n, name }) => (
               <div key={n} className="col-lg-4 col-md-6 portfolio-item">
-                <a href={`/assets/img/image-${n}.jpg`} className="glightbox" data-gallery="hotel-gallery" title={`${t.gallery.photo} ${i + 1}`}>
-                  <img src={`/assets/img/image-${n}.jpg`} alt={`${t.gallery.photo} ${i + 1}`} className="img-fluid gallery-img" loading="lazy" width="500" height="375" />
+                <a href={`/assets/img/image-${n}.jpg`} className="glightbox" data-gallery="hotel-gallery" data-title={name} title={name}>
+                  <img src={`/assets/img/image-${n}.jpg`} alt={name} className="img-fluid gallery-img" loading="lazy" width="500" height="375" />
                 </a>
+                <p className="gallery-caption">{name}</p>
               </div>
             ))}
           </div>

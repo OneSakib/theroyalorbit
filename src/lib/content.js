@@ -45,7 +45,18 @@ export const dict = {
       includes: ['Roomy, well-furnished room', 'Free Wi-Fi', 'Free parking', '24/7 customer support', 'Easy location on Court Road'],
       call: 'Call to Book',
     },
-    gallery: { title: 'Gallery', sub: 'A look at The Royal Orbit', photo: 'The Royal Orbit – photo' },
+    gallery: {
+      title: 'Gallery',
+      sub: 'A look at our rooms',
+      items: [
+        { n: 2, name: 'Double Bed Room with AC and TV' },
+        { n: 4, name: 'Room with White Linen, AC and TV' },
+        { n: 3, name: 'Room with Wardrobe and Side Table' },
+        { n: 5, name: 'Room with TV and Dressing Mirror' },
+        { n: 6, name: 'Room with Double Bed and Study Shelf' },
+        { n: 8, name: 'Room with Curtain and Wall-mounted TV' },
+      ],
+    },
     cta: {
       title: 'Book Your Stay Today',
       text: 'Call us now to book your room at The Royal Orbit. Comfort and good service at just ₹1200 per night.',
@@ -135,7 +146,18 @@ export const dict = {
       includes: ['खुला, अच्छे फ़र्नीचर वाला कमरा', 'फ्री वाई-फाई', 'फ्री पार्किंग', '24/7 कस्टमर सपोर्ट', 'कोर्ट रोड पर आसान लोकेशन'],
       call: 'कॉल करके बुक करें',
     },
-    gallery: { title: 'गैलरी', sub: 'द रॉयल ऑर्बिट की एक झलक', photo: 'द रॉयल ऑर्बिट – फ़ोटो' },
+    gallery: {
+      title: 'गैलरी',
+      sub: 'हमारे कमरों की एक झलक',
+      items: [
+        { n: 2, name: 'डबल बेड, AC और TV वाला कमरा' },
+        { n: 4, name: 'सफ़ेद बिस्तर, AC और TV वाला कमरा' },
+        { n: 3, name: 'अलमारी और साइड टेबल वाला कमरा' },
+        { n: 5, name: 'TV और ड्रेसिंग मिरर वाला कमरा' },
+        { n: 6, name: 'डबल बेड और स्टडी शेल्फ़ वाला कमरा' },
+        { n: 8, name: 'पर्दे और दीवार पर TV वाला कमरा' },
+      ],
+    },
     cta: {
       title: 'आज ही अपना कमरा बुक करें',
       text: 'द रॉयल ऑर्बिट में कमरा बुक करने के लिए अभी कॉल करें। सिर्फ़ ₹1200 प्रति रात में आराम और अच्छी सेवा।',
